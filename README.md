@@ -1,2 +1,2 @@
-# OddEvenSportsBookStrategy
-Automate Placement of Odd/Even Bets
+# SportsBookStrategy
+Automate Choosing & Placement of Odd/Even Bets
